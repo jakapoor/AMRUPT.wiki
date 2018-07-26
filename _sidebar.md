@@ -1,10 +1,10 @@
-# Home
+# [Home](https://github.com/jakapoor/AMRUPT/wiki)
 
 ***
 
 ## 1 - Abstract
 
-## 2 - Introduction
+## [2 - Introduction](https://github.com/jakapoor/AMRUPT/wiki/Introduction)
 * ### The problem
 * ### Background 
 * ### Previous work
