@@ -15,4 +15,4 @@
 * ### General architecture
 * ### Hardware implementation
 * ### Software implementation
-* #### Beamforming and MUSIC algorithm
+    * ### Beamforming and MUSIC algorithm
