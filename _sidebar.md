@@ -4,9 +4,9 @@
 
 ## [1 - Abstract](https://github.com/jakapoor/AMRUPT/wiki/Abstract)
 
-## [2 - Introduction](https://github.com/jakapoor/AMRUPT/wiki/Introduction)
-* ### The problem
-* ### Background 
+## 2 - Introduction
+* ### [The problem](https://github.com/jakapoor/AMRUPT/wiki/The problem)
+* ### [Background](https://github.com/jakapoor/AMRUPT/wiki/Background) 
 * ### Previous work
 
 ## 3 - Design requirements
