@@ -12,5 +12,6 @@
 ## 3 - Design requirements
 
 ## 4 - Technical Approach
+* ### General architecture
 * ### Hardware implementation
 * ### Software implementation
