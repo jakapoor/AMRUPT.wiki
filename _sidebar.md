@@ -15,4 +15,6 @@
 * ### General architecture
 * ### Hardware implementation
 * ### Software implementation
+    * ### Synchronization
     * ### Beamforming and MUSIC algorithm
+    * ### PDOA and ranging
