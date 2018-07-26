@@ -2,15 +2,15 @@
 
 ***
 
-## Abstract
+## 1 - Abstract
 
-## Introduction
-* ### The problem
-* ### Background 
-* ### Previous work
+## 2 - Introduction
+### 2 - 1 - The problem
+### 2 - 2 - Background 
+### 2 - 3 - Previous work
 
-## Design requirements
+## 3 - Design requirements
 
-## Technical Approach
-* ### Hardware implementation
-* ### Software implementation
+## 4 - Technical Approach
+### 4 - 1 - Hardware implementation
+### 4 - 2 - Software implementation
