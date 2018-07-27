@@ -6,8 +6,8 @@
 
 ## 2 - Introduction
 * ### [Wildlife tracking: the problem](https://github.com/jakapoor/AMRUPT/wiki/Wildlife-Tracking:-the-problem)
-* ### [Background](https://github.com/jakapoor/AMRUPT/wiki/Background) 
-* ### Previous work
+* ### [Previous work](https://github.com/jakapoor/AMRUPT/wiki/Background) 
+* ### State of the art
 
 ## 3 - Design requirements
 
