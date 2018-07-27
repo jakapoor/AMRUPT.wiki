@@ -1,5 +1,17 @@
 # Wildlife Telemetry
-In the recent past scientists have depended largely on the use of **_wildlife telemetry_** – _the remote sensing of animal movement, and physiological and environmental data_ – to understand migratory, movement, and association patterns. This class of tools has allowed wide-ranging, reclusive, and sensitive animals alike to be monitored continuously and undisturbed, in their natural environments, without the need for potentially invasive human presence. Most tracking technology used today by wildlife biologists involves the use of 1-3 researchers tracking animals while on foot (or by vehicle). This approach typically results in low-accuracy position information of just a few individuals for a relatively short period of time. Recent automated wildlife tracking systems have greatly improved the size of datasets that can be collected, but the extreme cost of such systems, as well as their often inadequate spatial resolution has limited their adoption into research programs.
+In the recent past scientists have depended largely on the use of wildlife telemetry – the remote sensing of animal movement, and physiological and environmental data – to understand migratory, movement, and association patterns. This class of tools has allowed wide-ranging, reclusive, and sensitive animals alike to be monitored continuously and undisturbed, in their natural environments, without the need for potentially invasive human presence. Most tracking technology used today by wildlife biologists involves the use of 1-3 researchers tracking animals while on foot (or by vehicle). This approach typically results in low-accuracy position information of just a few individuals for a relatively short period of time. Recent automated wildlife tracking systems have greatly improved the size of datasets that can be collected, although their typically extreme cost, as well as their often less-than-ideal spatial resolution has limited their adoption into research programs.
+# Approaches to automated wildlife localization
+##Self-positioning
+Perhaps the best known – and most widely adopted – versions of automated wildlife localization systems are self-positioning tags - those in which the device a tagged animal carries calculates its own position based on information received either from known-location transmitters or from environmental data.
+###Global Positioning System (GPS) tags
+Tags of this kind (e.g. Lotek PinPoint family) calculate their position at regular intervals from positioning signals received by satellites. They tend to be moderately to highly accurate (~3 m), but tend to be expensive, sometimes require manual retrieval of data from the unit, are not suitable for smaller animals due to large mass, and their high current consumption leads to low tag lifespan in the smallest units.
+###Geolocator tags
+Geolocator tags (e.g. Lotek LAT 2000 family) calculate their position from day length (used to establish latitude) and the timing of sunrise/sunset (used to establish longitude). Tags of this kind tend to have very long lifespans (when solar powered they may have indefinite lifespans) due to their low power consumption. Unfortunately, localization accuracy tends to be extremely coarse (on the order of km), and tags usually require manual retrieval of data.
+##Network-positioning
+A less commonly employed family of automated wildlife localization systems are those that utilize network-positioning – systems in which the device a tagged animal carries transmits information that is used by known-location receivers to calculate the transmitter’s position.
+###RSS (ARTS in Panama)
+###TDOA (ATLAS)
+###AOA (QRAAT system quail ridge)
 
 
 # Localization
