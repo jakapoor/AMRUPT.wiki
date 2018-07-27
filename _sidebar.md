@@ -5,7 +5,7 @@
 ## [1 - Abstract](https://github.com/jakapoor/AMRUPT/wiki/Abstract)
 
 ## 2 - Introduction
-* ### [The problem](https://github.com/jakapoor/AMRUPT/wiki/The-Problem)
+* ### [Wildlife tracking: the problem](https://github.com/jakapoor/AMRUPT/wiki/The-Problem)
 * ### [Background](https://github.com/jakapoor/AMRUPT/wiki/Background) 
 * ### Previous work
 
