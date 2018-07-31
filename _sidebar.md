@@ -2,7 +2,7 @@
 
 ***
 
-## [1 - Abstract](https://github.com/jakapoor/AMRUPT/wiki/Abstract)
+## 1 - Abstract
 
 ## 2 - Introduction
 * ### [Wildlife tracking: the problem](https://github.com/jakapoor/AMRUPT/wiki/Wildlife-Tracking:-the-problem)
