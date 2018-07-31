@@ -31,7 +31,7 @@ TDOA systems also require that the signals produced by transmitters are modulate
 TDOA systems also suffer from the effects of multipath interference (though to a much lesser extent than AOA or RSS-based systems), because such interference “smears” the received signal in time, making precise time of arrival estimates difficult in predominantly NLOS environments.
 
 An example of a TDOA automated wildlife system is the Advanced Tracking and Localization of Animals in real-life Systems (ATLAS) project. Systems like this one, although more accurate than existing AOA or RSS-based wildlife tracking systems, tend to be the most out of reach of researchers with small budgets due to the extreme expense of custom and high-tolerance timekeeping / synchronization hardware (such as specialized GPS units and oven-controlled crystal oscillators (OCXO)).
-#Motivation for the AMRUPT project
+# Motivation for the AMRUPT project
 Despite the diversity of available solutions for automated animal tracking, adoption of such systems by behavioral ecologists and conservation biologists has remained low. This is likely due to the fact that no available system or general approach has simultaneously and satisfactorily dealt with three primary issues: 
 
 **1. The cost of available systems is beyond the budgets of many research programs**
