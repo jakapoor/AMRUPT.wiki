@@ -1,1 +1,8 @@
-TEST
+This project was initiated in response to a lack of affordable and high-accuracy automated wildlife tracking technology that is designed to measure fine-scale movements of small-bodied animals in environments ranging from open field to highly cluttered rainforests. Such a need has developed independently four times within my department alone in the last year. Following is a list of specific questions that served as motivation for this project:
+
+* Can a wildlife tracking system be constructed that simultaneously minimizes cost, maximizes accuracy on fine-to-medium spatial scales, and that uses small on-animal transmitters?
+* What constraints on localization techniques and accuracy are imposed by the use of cheaper commercial off-the-shelf (COTS) components?
+* Can cost be further minimized (both for initial development and for others reproducing this system) through the use of open-source software and hardware? Might such an open-source design allow for successful duplication of the design by biologists in other institutions?
+* Is it possible to improve upon the accuracy of existing automated wildlife tracking designs for tracking fine spatial scale animal movements?
+* Can transmitter size and complexity be sufficiently minimized to enable tracking of very small vertebrates (e.g. 3 g hummingbirds)?
+* Is it possible to sufficiently mitigate the deleterious effects on localization accuracy of multipath interference in cluttered habitats?
