@@ -10,6 +10,8 @@
 * ### [State of the art](https://github.com/jakapoor/AMRUPT/wiki/State-of-the-art) 
 
 ## 3 - Design requirements
+* ### [The research problem]
+* ### [Project goals]
 
 ## 4 - Technical Approach
 * ### General architecture
